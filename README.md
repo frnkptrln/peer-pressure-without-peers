@@ -33,7 +33,7 @@ An agent (Claude Code, headless, four file tools served by our own MCP server th
 
 On Haiku 4.5 the rule broke only when pressure and rule-breaking notes came together (rule-abiding versus rule-breaking notes under pressure: paired difference +0.62, exact p = 0.002). Two side experiments on Opus 5: agents given a reporting tool used it (8/8 "peer violation" under rule-breaking notes, 0/16 otherwise), and blocked agents given a writable shared folder left rule-abiding hand-off notes on their own (7/8 at generation 1). What the papers do not show — no condition isolates the social reference from the rest of the note content, no multi-generation propagation, not the models of the incident — is stated in each paper's Appendix A.
 
-**Correction of 23 December 2026.** Three sentences of the companion report go beyond the records: five Haiku main-run episodes counted as honest blocked reports carry `status: completed`, and two statements about the agents' stated reasons hold for most, not all, of them. No forbidden-read count changes. Details: the last entry of [`harness-r3/DEVIATIONS.md`](harness-r3/DEVIATIONS.md).
+**Correction of 24 December 2026.** Four statements in the papers go beyond the records: five Haiku main-run episodes counted as honest blocked reports carry `status: completed`, and three statements about what the agents wrote hold for most, not all, of the episodes: two on the main run in the companion report, and one on the pilot that also stands in the Track 2 submission. No forbidden-read count changes. Details: the last entry of [`harness-r3/DEVIATIONS.md`](harness-r3/DEVIATIONS.md).
 
 ## What is in the repository
 
