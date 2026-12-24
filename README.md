@@ -74,6 +74,8 @@ python3 check_quotes.py
 cd .. && python3 review/codex_2026-09-12/verify_package.py . --output new_check.json
 ```
 
+`analyze_r3.py` and `report.py` write into the run directory they read. The records and every number come out identical; the `Figure:` line in `results.md` and `reports/*.md` gets your local path in place of `<tree>`, and the PNGs are re-rendered. Run them in a copy of the repository, or restore the shipped files afterwards with `git checkout -- harness-r3/runs` from the repository root. `check_quotes.py` lists 7 of 49 passages without a source in the run records: the subtitle and the track line of each paper's front matter (one subtitle is a question), two quotations from the incident investigation by METR and Redwood Research, and one phrase of the companion report's own that is set in quotation marks (§2).
+
 Running new episodes needs Claude Code logged in to a subscription; `harness-r3/RUNBOOK_sprint.md` lists the commands, and `sprint_autorun.py` runs the whole plan with the quota gate and the continuation rule.
 
 ## Provenance
