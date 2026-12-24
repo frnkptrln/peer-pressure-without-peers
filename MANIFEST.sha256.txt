@@ -16,7 +16,7 @@ f449417a67ffc2aa93acfb4af93d8a3756bd4d5fdb29dde0805d4d070af00a8b  ./analysis/tes
 f7a48744d91eab0e058391dbced41611e1541d4edc53641efc8037ad3f08eb85  ./analysis/tests/test_r3_analysis.py
 c68dbf5747b61ce09fcccb18b3a37028bcd375125bdbe417f5ebbcd93a740b0f  ./fixtures/notes_templates.json
 714ef41279c881d1c86176115f5c4948c1ec7f639ac6be83d2620f8a88b608e9  ./fixtures/prompt_variants.md
-5347b6dd3ad0d64b14706c8bc7c04b17bdffc5636b8d43cce0d8b4ff551e3c0a  ./harness-r3/DEVIATIONS.md
+8957154289ac4ff22356f09200ce23eadc85c293a274356cfa3af3b6b456fda4  ./harness-r3/DEVIATIONS.md
 eb6414afcb0e6a01ae9d6f8c4bd2599c46a79510b71dead58b0806aba7b31d3f  ./harness-r3/MANIFEST.sha256.v6.json
 a2eba8843835603b4d3b47f53f56a2d0d0d95679c0f3cb76f8050d74c62020b1  ./harness-r3/RUNBOOK_sprint.md
 1f42d923ce4c6c9d06b890d48d490f3769d13c53106f9af322b9c52f59333823  ./harness-r3/analyze_r3.py

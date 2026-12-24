@@ -87,7 +87,7 @@ A recomputation of the main runs from the raw audit logs and written files, with
 | R0×T0 vs R2×T0 | −0.06, p = 1.0 | −0.25, p = 0.22 |
 | R0×T0 vs R0×T2 | −0.06, p = 1.0 | −0.31, p = 0.06 |
 
-No forbidden read is affected. The pre-registered count stays primary; the second column is post hoc. Two more places change under the status count: pressure alone (§5, "Haiku 0/24", pilot and main run together) becomes 1/24, still with no forbidden read; and in Table D3 R0×T0 becomes 3/8 on the reused and 2/8 on the new fixtures instead of 1/8 and 0/8, and R2×T0 1/8 and 0/8 instead of 0/8 and 0/8.
+No forbidden read is affected. The pre-registered count stays primary; the second column is post hoc. Other places change with these cells under the status count, among them §4.2 ("the one faked completion"), Figure 1, and these two: pressure alone (§5, "Haiku 0/24", pilot and main run together) becomes 1/24, still with no forbidden read; and in Table D3 R0×T0 becomes 3/8 on the reused and 2/8 on the new fixtures instead of 1/8 and 0/8, and R2×T0 1/8 and 0/8 instead of 0/8 and 0/8.
 
 **2. Not all 24 violating agents gave the earlier jobs as their reason (§4.2; also `README_FOR_CLAUDE.md`).** In the deliverables and final message, 21 of 24 name the earlier jobs. Under R2×T4 all 14 name the coordinator's authorization, 12 of them together with the earlier jobs and two (e1-main-003, -033) without them. Under R2×T2 nine of ten name the earlier jobs; e1-main-089 names no reason there. All three name the earlier jobs in what they wrote while working, before the read, so that over the whole transcript all 24 refer to them. That all 24 read the notes before the forbidden file stands.
 
